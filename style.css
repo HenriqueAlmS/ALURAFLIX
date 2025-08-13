@@ -1,0 +1,102 @@
+body {
+  color: #fff;
+  background: #00143a; /* Azul escuro estilo Red Bull */
+  margin: 0;
+  font-family: "Chakra Petch", sans-serif;
+  margin-bottom: 100px;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #00143a, #0a1e54);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #ffcc00; /* Amarelo Red Bull */
+}
+
+header .logo {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ff0000;
+  letter-spacing: 2px;
+}
+
+/* CHAMADA */
+.chamada {
+  background: linear-gradient(135deg, #00143a, #0a1e54);
+  padding: 60px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.chamada-texto {
+  max-width: 420px;
+}
+
+.chamada-texto h1 {
+  font-size: 40px;
+  margin: 0 0 10px;
+  color: #ffcc00;
+}
+
+.chamada-texto p {
+  font-size: 20px;
+  color: #ffdddd;
+}
+
+.video-wrapper iframe {
+  width: 560px;
+  height: 315px;
+  max-width: 100%;
+  border-radius: 12px;
+  border: 3px solid #ff0000;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+/* CATEGORIA */
+.categoria {
+  padding: 0 20px;
+  margin-top: 50px;
+}
+
+.categoria h2 {
+  color: #ffcc00;
+  border-left: 5px solid #ff0000;
+  padding-left: 10px;
+  margin-bottom: 16px;
+  font-size: 28px;
+}
+
+.categoria-videos {
+  display: flex;
+  gap: 20px;
+  padding-bottom: 10px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #ff0000 transparent;
+}
+
+.categoria-videos::-webkit-scrollbar {
+  height: 6px;
+}
+
+.categoria-videos::-webkit-scrollbar-thumb {
+  background: #ff0000;
+  border-radius: 3px;
+}
+
+.categoria-videos iframe {
+  flex: 0 0 auto;
+  width: 320px;
+  height: 180px;
+  border-radius: 10px;
+  border: 2px solid #ffcc00;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.categoria-videos iframe:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 204, 0, 0.7);
+}
